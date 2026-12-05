@@ -1,0 +1,7 @@
+ac12ce32e71c0548179e50d86e6a082e337f04992330371f87b456c7c69861db  bleachwrt-aria.bin
+9f749059ae4d7f3e0e3a524b9b539b7ca7bafdaaa2f71fbcf0e0820ee8d627e0  openwrt-24.10.5-mediatek-filogic-qihoo_360t7-squashfs-sysupgrade.itb
+81de94c238dce30f8ab098c145cfc86d92a329d14a68c267a915e5eeabf5deab  openwrt-mediatek-filogic-qihoo_360t7-initramfs-recovery.itb
+353f55cbc442ddad8cd6daf3fe078c190250c86375c3f029db9d3254c2451d13  360t7-OLD-uboot-fip.bin
+f3574ee6574b5f81d088e033f075cdb76013c77dbb476b539b264306a3414e62  kmod-mtd-rw_6.6.119.2021.02.28~e8776739-r1_aarch64_cortex-a53.ipk
+20b19bbb530c944c2e38cb07a8114f294202f7c52196fea879a33ac34e45d3eb  openwrt-24.10.5-mediatek-filogic-qihoo_360t7-preloader.bin
+60bbbd61028592cf518c1cef43615225df68b0e4bdea525fc0af9a586fb43162  openwrt-24.10.5-mediatek-filogic-qihoo_360t7-bl31-uboot.fip
