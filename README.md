@@ -58,7 +58,7 @@
 
 固件体积较大，放在 **GitHub Releases**，不进入 git 历史：
 
-- Release 页面：<https://github.com/zseagate/360t7-bleachwrt-upgrade/releases>
+- Release 页面：<https://github.com/zseagate/360t7-bleachwrt-upgrade/releases/tag/firmware-2026-12-06>
 - 校验和见 [`firmware/SHA256SUMS`](firmware/SHA256SUMS)
 
 包含：
